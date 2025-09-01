@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela DRE - Escola</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #e91e63; /* Cor rosa */
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #e91e63; /* Rosa de fundo nas cabeçalhos */
+            color: white;
+        }
+        td {
+            background-color: #fce4ec; /* Cor rosa bem clara */
+        }
+        .total {
+            font-weight: bold;
+            background-color: #f8bbd0; /* Tom de rosa mais suave */
+        }
+        .highlight {
+            background-color: #f8bbd0; /* Cor de destaque para os totais */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Tabela DRE - Escola</h1>
+        <table>
+            <tr>
+                <th>Receitas</th>
+                <th>Valores</th>
+            </tr>
+            <tr>
+                <td>Receitas de mensalidades</td>
+                <td>R$ 50.000,00</td>
+            </tr>
+            <tr>
+                <td>Outras receitas (ex.: eventos, vendas)</td>
+                <td>R$ 5.000,00</td>
+            </tr>
+            <tr class="highlight">
+                <td>Total de Receitas</td>
+                <td>R$ 55.000,00</td>
+            </tr>
+
+            <tr>
+                <th>Despesas</th>
+                <th>Valores</th>
+            </tr>
+            <tr>
+                <td>Despesas com pessoal (professores, funcionários)</td>
+                <td>R$ 30.000,00</td>
+            </tr>
+            <tr>
+                <td>Despesas administrativas (contabilidade, marketing)</td>
+                <td>R$ 5.000,00</td>
+            </tr>
+            <tr>
+                <td>Despesas com infraestrutura (manutenção, aluguel)</td>
+                <td>R$ 8.000,00</td>
+            </tr>
+            <tr>
+                <td>Outras despesas</td>
+                <td>R$ 2.000,00</td>
+            </tr>
+            <tr class="highlight">
+                <td>Total de Despesas</td>
+                <td>R$ 45.000,00</td>
+            </tr>
+
+            <tr class="total">
+                <td>Resultado Operacional</td>
+                <td>R$ 10.000,00</td>
+            </tr>
+            <tr>
+                <td>Impostos e Contribuições</td>
+                <td>R$ 1.500,00</td>
+            </tr>
+            <tr class="total">
+                <td>Resultado Líquido</td>
+                <td>R$ 8.500,00</td>
+            </tr>
+        </table>
+    </div>
+
+</body>
+</html>
